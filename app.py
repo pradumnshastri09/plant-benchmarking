@@ -141,7 +141,7 @@ if page == "📊 Overview":
         <b>APC:</b> {best_shr['apc_pct']:.2f}% &nbsp;|&nbsp;
         <b>SCC:</b> {best_shr['scc_kg_kwh']:.3f} kg/kWh<br>
         <b>PLF:</b> {best_shr['plf_pct']:.1f}% &nbsp;|&nbsp;
-        <b>Variable Cost:</b> {best_shr['total_variable_cost_paise_per_unit']:.1f} paise/unit
+        <b>Variable Cost:</b> {best_shr['total_variable_cost_paise_per_unit']:.1f} Rs.Cr.
         </div>
         """, unsafe_allow_html=True)
     with col2:
@@ -153,7 +153,7 @@ if page == "📊 Overview":
         <b>APC:</b> {worst_shr['apc_pct']:.2f}% &nbsp;|&nbsp;
         <b>SCC:</b> {worst_shr['scc_kg_kwh']:.3f} kg/kWh<br>
         <b>PLF:</b> {worst_shr['plf_pct']:.1f}% &nbsp;|&nbsp;
-        <b>Variable Cost:</b> {worst_shr['total_variable_cost_paise_per_unit']:.1f} paise/unit
+        <b>Variable Cost:</b> {worst_shr['total_variable_cost_paise_per_unit']:.1f} Rs.Cr.
         </div>
         """, unsafe_allow_html=True)
 
